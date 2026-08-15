@@ -13,6 +13,7 @@
 
 <h2>📃 Certificates:</h2>
 - <b>CompTIA A+</b>
+
   - <b><i>in progress</i></b>
 
 <h2>📺 Popular YouTube Videos</h2>
