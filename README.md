@@ -2,7 +2,7 @@
 
 <h2>👨‍💻 Home Labs & Projects:</h2> 
 
-- <b>Information Technology and Homelabs</b>
+- <b>Information Technology Homelabs</b>
 
     - [Windows Server 2019 Active Directory & Network Administration Homelab with DNS & DHCP]
     - [Cisco Packet Tracer]
