@@ -5,7 +5,10 @@
 - <b>Information Technology Homelabs</b>
 
     - [Windows Server 2019 Active Directory & Network Administration Homelab with DNS & DHCP]
+    - [Ticketing System Lab]
+    - [Azure Active Directory]
     - [Cisco Packet Tracer]
+      
 - <b>AI and Machine Learning with Python</b>
 
     - [Crocodile Species Classification](https://github.com/BrandonNivin/Crocodile-Classification)
